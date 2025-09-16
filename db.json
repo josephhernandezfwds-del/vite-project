@@ -1,0 +1,228 @@
+{
+  "tasks": [
+    {
+      "id": "ff47",
+      "titulo": "1",
+      "completed": false,
+      "date": "2025-09-12T21:12:06.690Z"
+    }
+  ],
+  "usuarios": [
+    {
+      "id": "e21b",
+      "nombre": "a",
+      "correo": "b",
+      "contraseña": "c"
+    },
+    {
+      "id": "1208",
+      "nombre": "joseph",
+      "correo": "123",
+      "contraseña": "123"
+    },
+    {
+      "id": "6f30",
+      "nombre": "joseph",
+      "correo": "123",
+      "contraseña": "123"
+    },
+    {
+      "id": "7a59",
+      "nombre": "joseph",
+      "correo": "123",
+      "contraseña": "123"
+    },
+    {
+      "id": "a319",
+      "nombre": "joseph",
+      "correo": "123",
+      "contraseña": "123"
+    },
+    {
+      "id": "8648",
+      "nombre": "joseph",
+      "correo": "123",
+      "contraseña": "123"
+    },
+    {
+      "id": "dbcc",
+      "nombre": "joseph",
+      "correo": "123",
+      "contraseña": "123"
+    },
+    {
+      "id": "8d95",
+      "nombre": "joseph",
+      "correo": "123",
+      "contraseña": "123"
+    },
+    {
+      "id": "2825",
+      "nombre": "joseph",
+      "correo": "123",
+      "contraseña": "123"
+    },
+    {
+      "id": "37f6",
+      "nombre": "joseph",
+      "correo": "123",
+      "contraseña": "123"
+    },
+    {
+      "id": "7ee8",
+      "nombre": "joseph",
+      "correo": "123",
+      "contraseña": "123"
+    },
+    {
+      "id": "3732",
+      "nombre": "joseph",
+      "correo": "123",
+      "contraseña": "123"
+    },
+    {
+      "id": "6d9d",
+      "nombre": "joseph",
+      "correo": "123",
+      "contraseña": "123"
+    },
+    {
+      "id": "7ccc",
+      "nombre": "joseph",
+      "correo": "123",
+      "contraseña": "123"
+    },
+    {
+      "id": "3e82",
+      "nombre": "joseph",
+      "correo": "123",
+      "contraseña": "123"
+    },
+    {
+      "id": "e24c",
+      "nombre": "joseph",
+      "correo": "123",
+      "contraseña": "123"
+    },
+    {
+      "id": "2fe9",
+      "nombre": "joseph",
+      "correo": "123",
+      "contraseña": "123"
+    },
+    {
+      "id": "fd90",
+      "nombre": "joseph",
+      "correo": "123",
+      "contraseña": "123"
+    },
+    {
+      "id": "aba0",
+      "nombre": "dd",
+      "correo": "ggg",
+      "contraseña": "mmm"
+    },
+    {
+      "id": "b6c4",
+      "nombre": "dd",
+      "correo": "ggg",
+      "contraseña": "mmm"
+    },
+    {
+      "id": "c5f2",
+      "nombre": "dd",
+      "correo": "ggg",
+      "contraseña": "mmm"
+    },
+    {
+      "id": "2cc2",
+      "nombre": "dd",
+      "correo": "ggg",
+      "contraseña": "mmm"
+    },
+    {
+      "id": "65cb",
+      "nombre": "dd",
+      "correo": "ggg",
+      "contraseña": "mmm"
+    },
+    {
+      "id": "f05f",
+      "nombre": "dd",
+      "correo": "ggg",
+      "contraseña": "mmm"
+    },
+    {
+      "id": "b684",
+      "nombre": "j",
+      "correo": "a",
+      "contraseña": "b"
+    },
+    {
+      "id": "fbd3",
+      "nombre": "j",
+      "correo": "a",
+      "contraseña": "b"
+    },
+    {
+      "id": "d69c",
+      "nombre": "j",
+      "correo": "a",
+      "contraseña": "b"
+    },
+    {
+      "id": "6a94",
+      "nombre": "j",
+      "correo": "a",
+      "contraseña": "b"
+    },
+    {
+      "id": "2527",
+      "nombre": "j",
+      "correo": "a",
+      "contraseña": "b"
+    },
+    {
+      "id": "d4e2",
+      "nombre": "j",
+      "correo": "a",
+      "contraseña": "b"
+    },
+    {
+      "id": "5161",
+      "nombre": "j",
+      "correo": "a",
+      "contraseña": "b"
+    },
+    {
+      "id": "0d65",
+      "nombre": "j",
+      "correo": "a",
+      "contraseña": "b"
+    },
+    {
+      "id": "7de3",
+      "nombre": "j",
+      "correo": "a",
+      "contraseña": "b"
+    },
+    {
+      "id": "e814",
+      "nombre": "j",
+      "correo": "a",
+      "contraseña": "b"
+    },
+    {
+      "id": "a82c",
+      "nombre": "j",
+      "correo": "a",
+      "contraseña": "b"
+    },
+    {
+      "id": "7c97",
+      "nombre": "casa",
+      "correo": "casa",
+      "contraseña": "casa"
+    }
+  ]
+}

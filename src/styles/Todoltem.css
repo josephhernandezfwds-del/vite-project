@@ -1,0 +1,22 @@
+.botones {
+  display: flex;
+  justify-content: center; /* centra horizontalmente */
+  align-items: center;     /* centra verticalmente (si el contenedor tiene altura) */
+  gap: 1rem;               /* espacio entre botones */
+  margin-top: 2rem;        /* espacio hacia arriba */
+}
+
+.botones button {
+  background: #1976d2;
+  color: rgb(255, 255, 255);
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.botones button:hover {
+  background: #0d47a1;
+}

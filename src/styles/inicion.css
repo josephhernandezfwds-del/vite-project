@@ -1,0 +1,24 @@
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #98d414;
+  padding: 10px 20px;
+  color: rgb(157, 27, 27);
+}
+
+/* Botón de menú (hamburguesa ☰) */
+.menu-btn {
+  font-size: 24px;
+  background: none;
+  border: none;
+  color: rgb(125, 25, 25);
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+/* Animación al pasar el mouse */
+.menu-btn:hover {
+  transform: scale(1.2);
+
+}
